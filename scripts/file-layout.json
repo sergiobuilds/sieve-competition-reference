@@ -1,0 +1,71 @@
+{
+	"root_files": [
+		".editorconfig",
+		".env.example",
+		".gitattributes",
+		".gitignore",
+		".jscpd.json",
+		".npmrc",
+		"AGENTS.md",
+		"CLAUDE.md",
+		"CONTRIBUTING.md",
+		"Cargo.lock",
+		"Cargo.toml",
+		"LICENSE",
+		"Makefile",
+		"PUBLIC-SCOPE.json",
+		"README.md",
+		"bun.lock",
+		"go.mod",
+		"go.sum",
+		"intent.md",
+		"package-lock.json",
+		"package.json",
+		"pnpm-lock.yaml",
+		"pnpm-workspace.yaml",
+		"pyproject.toml",
+		"requirements.txt",
+		"tsconfig.json",
+		"uv.lock",
+		"yarn.lock"
+	],
+	"root_directories": [
+		".agents",
+		".claude",
+		".githooks",
+		".github",
+		"apps",
+		"data",
+		"docs",
+		"packages",
+		"scripts",
+		"src",
+		"tests",
+		"vendor"
+	],
+	"owned_directories": {},
+	"test_paths": [
+		"tests/.+",
+		"src/.+",
+		"packages/.+"
+	],
+	"code_paths": [
+		"src/.+",
+		"tests/.+",
+		"scripts/.+",
+		"vendor/.+",
+		"apps/.+",
+		"data/.+",
+		"packages/.+"
+	],
+	"markdown_paths": [
+		"(docs|\\.github)/.+\\.md",
+		".+/(README|AGENTS)\\.md",
+		"vendor/.+\\.md",
+		"\\.(agents|claude)/.+\\.md",
+		"\\.github/.+\\.md"
+	],
+	"mdx_paths": [
+		"docs/.+\\.mdx"
+	]
+}
